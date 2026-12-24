@@ -1,0 +1,966 @@
+{
+  "summary": {
+    "generatedAt": "2026-09-18T16:24:09.824Z",
+    "routes": [
+      {
+        "route": "/",
+        "roundImageCount": 19,
+        "loadedImageCount": 19,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/choose-watch",
+        "roundImageCount": 18,
+        "loadedImageCount": 18,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/watch-details",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/confirm-address",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/card-info",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/hard-token",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/registered",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/smart-review",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/success",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/processing",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/watch-link",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/whatsapp",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      }
+    ],
+    "failures": [],
+    "overflowFailures": [],
+    "pass": true
+  },
+  "results": [
+    {
+      "route": "/",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-gold_9c79be51.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-silver_5953d461.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-orange_75dc8a33.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-blue_e185c7da.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-green_cca8c3ce.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-pink_864293b7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-purple_11f2f3a6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-white_5c95221b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-brown_989e4d91.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-rosegold_2aca7942.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-teal_471b7251.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-navy_4e73be87.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-mint_f397451b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-yellow_412bfaa0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-coral_4907a1a7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-lavender_87e9e4f8.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-gold_9c79be51.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-silver_5953d461.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-orange_75dc8a33.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-blue_e185c7da.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-green_cca8c3ce.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-pink_864293b7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-purple_11f2f3a6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-white_5c95221b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-brown_989e4d91.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-rosegold_2aca7942.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-teal_471b7251.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-navy_4e73be87.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-mint_f397451b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-yellow_412bfaa0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-coral_4907a1a7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-lavender_87e9e4f8.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/choose-watch",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-gold_9c79be51.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-silver_5953d461.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-orange_75dc8a33.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-blue_e185c7da.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-green_cca8c3ce.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-pink_864293b7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-purple_11f2f3a6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-white_5c95221b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-brown_989e4d91.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-rosegold_2aca7942.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-teal_471b7251.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-navy_4e73be87.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-mint_f397451b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-yellow_412bfaa0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-coral_4907a1a7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-lavender_87e9e4f8.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-gold_9c79be51.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-silver_5953d461.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-orange_75dc8a33.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-blue_e185c7da.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-red_308f0913.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-green_cca8c3ce.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-pink_864293b7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-purple_11f2f3a6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-white_5c95221b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-brown_989e4d91.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-rosegold_2aca7942.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-teal_471b7251.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-navy_4e73be87.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-mint_f397451b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-yellow_412bfaa0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-coral_4907a1a7.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/watch-lavender_87e9e4f8.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/watch-details",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/confirm-address",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/card-info",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/hard-token",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/nbe_hard_token_device_2026_f7a3bcfb.png",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/registered",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/smart-review",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/success",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/processing",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/watch-link",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/whatsapp",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_emblem_2026_f07b9ba6.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/watch-black_c7954579.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    }
+  ]
+}
