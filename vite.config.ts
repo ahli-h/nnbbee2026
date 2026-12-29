@@ -150,7 +150,12 @@ function vitePluginManusDebugCollector(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector()];
+// أدوات محرر Manus (جسر المعاينة وجامع السجلات) تعمل في وضع التطوير فقط:
+// فهي تضيف مستمع unload يخالف سياسة الأذونات في المتصفح، وتُضخّم صفحة الإنتاج.
+const editorPlugins =
+  process.env.NODE_ENV === "production" ? [] : [vitePluginManusRuntime(), vitePluginManusDebugCollector()];
+
+const plugins = [react(), tailwindcss(), jsxLocPlugin(), ...editorPlugins];
 
 export default defineConfig({
   plugins,
