@@ -1,0 +1,1 @@
+ALTER TABLE `liveVisitors` ADD `redirectTo` varchar(50);

@@ -1,0 +1,14 @@
+.git
+.gitignore
+node_modules
+**/node_modules
+dist
+build
+coverage
+*.log
+.env
+.env.*
+.DS_Store
+assets-source
+*.md
+!README.md

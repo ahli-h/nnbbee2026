@@ -1,0 +1,719 @@
+{
+  "counts": {
+    "visuallyInteractive": 71,
+    "visuallyInteractiveWithoutAction": 0
+  },
+  "interactiveWithoutAction": [],
+  "allInteractive": [
+    {
+      "file": "client/src/components/DashboardLayout.tsx",
+      "line": 222,
+      "tag": "DropdownMenuItem",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/components/ErrorBoundary.tsx",
+      "line": 42,
+      "tag": "button",
+      "label": "Reload Page",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/components/SecurityNoticeControl.tsx",
+      "line": 28,
+      "tag": "button",
+      "label": "تنبيه",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/components/SecurityNoticeControl.tsx",
+      "line": 88,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/components/SecurityNoticeControl.tsx",
+      "line": 112,
+      "tag": "button",
+      "label": "حسناً",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 256,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 286,
+      "tag": "button",
+      "label": "خروج",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 361,
+      "tag": "div",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 408,
+      "tag": "div",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 438,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 480,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 506,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 559,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 575,
+      "tag": "button",
+      "label": "✅ موافقة",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 579,
+      "tag": "button",
+      "label": "❌ رفض",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 587,
+      "tag": "button",
+      "label": "📱 واتساب",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 608,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 626,
+      "tag": "button",
+      "label": "إرسال",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 644,
+      "tag": "button",
+      "label": "💾 حفظ الرابط",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 667,
+      "tag": "button",
+      "label": "🗑️ حذف جميع العملاء غير النشطين ( )",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 691,
+      "tag": "button",
+      "label": "❌ إلغاء",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 757,
+      "tag": "button",
+      "label": "🔄 تحديث",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 773,
+      "tag": "button",
+      "label": "✕ إغلاق",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 826,
+      "tag": "button",
+      "label": "جميع الجلسات ( )",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 842,
+      "tag": "button",
+      "label": "متصلين الآن ( )",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 960,
+      "tag": "button",
+      "label": "تسجيل الدخول",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 981,
+      "tag": "button",
+      "label": "الساعات",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 1002,
+      "tag": "button",
+      "label": "العنوان",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 1040,
+      "tag": "button",
+      "label": "⚠️ تصفير عداد الزوار",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/AdminDashboard.tsx",
+      "line": 1086,
+      "tag": "button",
+      "label": "إلغاء",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/CardInfo.tsx",
+      "line": 131,
+      "tag": "button",
+      "label": "متابعة ←",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ChooseWatch.tsx",
+      "line": 57,
+      "tag": "button",
+      "label": "← رجوع",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ChooseWatch.tsx",
+      "line": 77,
+      "tag": "div",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmAddress.tsx",
+      "line": 125,
+      "tag": "button",
+      "label": "الرئيسية",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmAddress.tsx",
+      "line": 196,
+      "tag": "button",
+      "label": "تعديل البيانات",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmAddress.tsx",
+      "line": 202,
+      "tag": "button",
+      "label": "العودة للرئيسية",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmAddress.tsx",
+      "line": 380,
+      "tag": "label",
+      "label": "الفترة الصباحية (9 ص - 2 م)",
+      "hasOnClick": false,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmAddress.tsx",
+      "line": 391,
+      "tag": "label",
+      "label": "الفترة المسائية (2 م - 8 م)",
+      "hasOnClick": false,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ConfirmOTP.tsx",
+      "line": 103,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": true,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/HardToken.tsx",
+      "line": 158,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": true,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Home.tsx",
+      "line": 70,
+      "tag": "div",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Home.tsx",
+      "line": 83,
+      "tag": "button",
+      "label": "عرض جميع الألوان ←",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Home.tsx",
+      "line": 94,
+      "tag": "button",
+      "label": "اطلب ساعتك الآن",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Home.tsx",
+      "line": 125,
+      "tag": "button",
+      "label": "اختر لون ساعتك المفضل ←",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 67,
+      "tag": "button",
+      "label": "افراد",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 83,
+      "tag": "button",
+      "label": "شركات",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 131,
+      "tag": "button",
+      "label": "نسيت كود المستخدم",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 156,
+      "tag": "button",
+      "label": "تسجيل الدخول",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 173,
+      "tag": "button",
+      "label": "سجل الان",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Login.tsx",
+      "line": 211,
+      "tag": "a",
+      "label": "",
+      "hasOnClick": false,
+      "href": "{item.href}",
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/OTP.tsx",
+      "line": 85,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/OTP.tsx",
+      "line": 143,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": true,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/OTP.tsx",
+      "line": 149,
+      "tag": "button",
+      "label": "إعادة إرسال الرمز",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Password.tsx",
+      "line": 97,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Password.tsx",
+      "line": 104,
+      "tag": "p",
+      "label": "هل نسيت كلمة المرور؟",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Password.tsx",
+      "line": 123,
+      "tag": "button",
+      "label": "← العودة لكود المستخدم",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Registered.tsx",
+      "line": 101,
+      "tag": "button",
+      "label": "العودة للرئيسية",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ResetPassword.tsx",
+      "line": 25,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ResetPassword.tsx",
+      "line": 49,
+      "tag": "button",
+      "label": "إرسال رمز التحقق",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/ResetPassword.tsx",
+      "line": 63,
+      "tag": "button",
+      "label": "العودة لتسجيل الدخول",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/SecurityNotice.tsx",
+      "line": 66,
+      "tag": "button",
+      "label": "العودة للرئيسية",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/SecurityNotice.tsx",
+      "line": 141,
+      "tag": "button",
+      "label": "عرض التنبيه",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/SecurityNotice.tsx",
+      "line": 219,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/SecurityNotice.tsx",
+      "line": 243,
+      "tag": "button",
+      "label": "حسناً",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/Success.tsx",
+      "line": 88,
+      "tag": "button",
+      "label": "العودة للرئيسية",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WatchDetails.tsx",
+      "line": 47,
+      "tag": "button",
+      "label": "← رجوع",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WatchDetails.tsx",
+      "line": 95,
+      "tag": "button",
+      "label": "اطلب هذه الساعة ←",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WatchLink.tsx",
+      "line": 122,
+      "tag": "a",
+      "label": "",
+      "hasOnClick": false,
+      "href": "\"https://apps.apple.com/us/app/nbe-token/id1598804254\"",
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WatchLink.tsx",
+      "line": 132,
+      "tag": "a",
+      "label": "",
+      "hasOnClick": false,
+      "href": "\"https://play.google.com/store/apps/details?id=com.NBEProdToken.MSS\"",
+      "disabled": false,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WatchLink.tsx",
+      "line": 163,
+      "tag": "button",
+      "label": "",
+      "hasOnClick": true,
+      "href": null,
+      "disabled": true,
+      "isSubmit": false
+    },
+    {
+      "file": "client/src/pages/WhatsAppContact.tsx",
+      "line": 73,
+      "tag": "a",
+      "label": "تواصل معنا عبر واتساب",
+      "hasOnClick": false,
+      "href": "{whatsAppLink}",
+      "disabled": false,
+      "isSubmit": false
+    }
+  ]
+}

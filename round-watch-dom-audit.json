@@ -1,0 +1,721 @@
+{
+  "summary": {
+    "generatedAt": "2026-08-26T01:09:50.154Z",
+    "routes": [
+      {
+        "route": "/",
+        "roundImageCount": 7,
+        "loadedImageCount": 7,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/choose-watch",
+        "roundImageCount": 13,
+        "loadedImageCount": 13,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/watch-details",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/card-info",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/hard-token",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/registered",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/smart-review",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/success",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/processing",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/watch-link",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "route": "/whatsapp",
+        "roundImageCount": 1,
+        "loadedImageCount": 1,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      }
+    ],
+    "failures": [],
+    "overflowFailures": [],
+    "pass": true
+  },
+  "results": [
+    {
+      "route": "/",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-gold-2026-v3_e3f5f687.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-silver-2026-v3_a19fc0d9.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-orange-2026-v3_35e7a04c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-blue-2026-v3_a57ed255.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-gold-2026-v3_e3f5f687.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-silver-2026-v3_a19fc0d9.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-orange-2026-v3_35e7a04c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-blue-2026-v3_a57ed255.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/choose-watch",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-gold-2026-v3_e3f5f687.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-silver-2026-v3_a19fc0d9.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-orange-2026-v3_35e7a04c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-blue-2026-v3_a57ed255.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-green-2026-v3_b4cf7cc6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-pink-2026-v3_e4b701d0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-purple-2026-v3_e011c16c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-white-2026-v3_a00d0b7b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-brown-2026-v3_b8834140.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-rosegold-2026-v3_2f40d246.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-teal-2026-v3_db44455d.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-gold-2026-v3_e3f5f687.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-silver-2026-v3_a19fc0d9.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-orange-2026-v3_35e7a04c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-blue-2026-v3_a57ed255.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/smartwatch-red-reference_ca56365b.webp",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-green-2026-v3_b4cf7cc6.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-pink-2026-v3_e4b701d0.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-purple-2026-v3_e011c16c.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-white-2026-v3_a00d0b7b.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-brown-2026-v3_b8834140.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-rosegold-2026-v3_2f40d246.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-teal-2026-v3_db44455d.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/watch-details",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/card-info",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/hard-token",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        },
+        {
+          "src": "/manus-storage/hard_token_device_4f2968d2.png",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/registered",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/smart-review",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/success",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/processing",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/watch-link",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    },
+    {
+      "route": "/whatsapp",
+      "viewport": {
+        "innerWidth": 390,
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "images": [
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/nbe_logo_27b1f7f7.webp",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ],
+      "roundImages": [
+        {
+          "src": "/manus-storage/public-smartwatch-black-2026-v3_e70f35df.png",
+          "complete": true,
+          "naturalWidth": 1920,
+          "naturalHeight": 1920
+        }
+      ]
+    }
+  ]
+}

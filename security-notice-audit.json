@@ -1,0 +1,26 @@
+{
+  "before": {
+    "documentClientWidth": 390,
+    "documentScrollWidth": 390,
+    "dialogCount": 0
+  },
+  "opened": {
+    "dialogVisible": true,
+    "imageComplete": true,
+    "imageNaturalWidth": 1536,
+    "imageNaturalHeight": 1024,
+    "closeButtonVisible": true,
+    "bodyOverflow": "hidden",
+    "modalWidth": 366.625,
+    "modalHeight": 244.40625,
+    "viewportWidth": 390,
+    "viewportHeight": 844,
+    "documentClientWidth": 390,
+    "documentScrollWidth": 390
+  },
+  "afterClose": {
+    "dialogCount": 0,
+    "bodyOverflow": ""
+  },
+  "pass": true
+}
